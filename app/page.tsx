@@ -204,7 +204,7 @@ export default function DashboardPage() {
                 Coherent Dashboard
               </h1>
               <h2 className="text-sm text-black">
-                {dashboardName || 'Global Normothermic Machine Perfusion Market'}
+                {dashboardName || 'Global Avocado Oil Market'}
               </h2>
             </div>
           </div>
@@ -216,6 +216,14 @@ export default function DashboardPage() {
           <GlobalKPICards />
         </div>
 
+        <div
+          className="mb-6 rounded-lg border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-950 shadow-sm"
+          role="alert"
+        >
+          <p className="font-semibold leading-snug">
+            NOTE: All the data in the dashboard is demo data. No real world data is related to this
+          </p>
+        </div>
 
         <div className="grid grid-cols-12 gap-6">
           {/* Sidebar - Enhanced Filter Panel */}

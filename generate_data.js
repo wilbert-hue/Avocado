@@ -13,36 +13,52 @@ const regions = {
   "Middle East & Africa": ["GCC", "South Africa", "Rest of Middle East & Africa"]
 };
 
-// New segment definitions with market share splits (proportions within each segment type)
+// Segment definitions (avocado / edible oil taxonomy) — shares sum to 1.0 per segment type
 const segmentTypes = {
-  "By Type": {
-    "Sub-Normothermic Perfusion (20–34°C)": 0.55,
-    "Warm or Normothermic Perfusion (35–37°C)": 0.45
+  "By Product Type": {
+    "Extra virgin Oil": 0.28,
+    "Virgin Oil": 0.22,
+    "Pure or Refined Oil": 0.24,
+    "Blends": 0.14,
+    "Others (Oil Spray, etc.)": 0.12
   },
   "By Organ Type": {
-    "Liver": 0.35,
-    "Heart": 0.22,
-    "Lung": 0.18,
-    "Kidney": 0.15,
-    "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": 0.10
+    "Hass": 0.35,
+    "Fuerte": 0.22,
+    "Pinkerton": 0.18,
+    "Bacon": 0.15,
+    "Others (Varieties)": 0.10
   },
   "Application / Use Case": {
-    "Organ Preservation": 0.30,
-    "Viability Assessment": 0.25,
-    "Physiologic Transport": 0.20,
-    "Reconditioning Marginal Organs": 0.15,
-    "Others (Research Use / Protocol development)": 0.10
+    "Cooking & Culinary": 0.30,
+    "Food Processing & Ingredients": 0.25,
+    "Topical & Skincare Applications": 0.20,
+    "Pharmaceuticals & Nutraceuticals": 0.15,
+    "Others (Industrial, Animal Feed, etc.)": 0.10
   },
   "By End User": {
-    "Hospitals & Clinics": 0.40,
-    "Specialty Clinic/Centers": 0.25,
-    "Transplant Centers": 0.25,
-    "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": 0.10
+    "Cosmetics & Personal Care": 0.40,
+    "Food & Beverages": 0.25,
+    "Pharmaceuticals": 0.25,
+    "Others (Nutraceuticals, etc.)": 0.10
+  },
+  "By Packaging": {
+    "Bottles": 0.35,
+    "Pouches": 0.25,
+    "Tins": 0.22,
+    "Others (Jars, etc.)": 0.18
+  },
+  "By Distribution Channel": {
+    "B2B": 0.35,
+    "Supermarkets or Hypermarkets": 0.18,
+    "Convenience Stores": 0.12,
+    "Others (Specialty Stores, etc.)": 0.08,
+    "E commerce Platforms": 0.15,
+    "Company Owned Websites": 0.12
   }
 };
 
-// Regional base values (USD Million) for 2021 - total market per region
-// Global Normothermic Machine Perfusion market ~$300M in 2021, growing ~12% CAGR
+// Regional base values (USD Million) for 2021 — total market per region (illustrative)
 const regionBaseValues = {
   "North America": 120,
   "Europe": 90,
@@ -71,29 +87,46 @@ const regionGrowthRates = {
 
 // Segment-specific growth multipliers (relative to regional base CAGR)
 const segmentGrowthMultipliers = {
-  "By Type": {
-    "Sub-Normothermic Perfusion (20–34°C)": 0.95,
-    "Warm or Normothermic Perfusion (35–37°C)": 1.07
+  "By Product Type": {
+    "Extra virgin Oil": 0.95,
+    "Virgin Oil": 1.02,
+    "Pure or Refined Oil": 1.05,
+    "Blends": 1.10,
+    "Others (Oil Spray, etc.)": 1.12
   },
   "By Organ Type": {
-    "Liver": 1.08,
-    "Heart": 1.05,
-    "Lung": 1.12,
-    "Kidney": 0.95,
-    "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": 1.20
+    "Hass": 1.08,
+    "Fuerte": 1.04,
+    "Pinkerton": 1.10,
+    "Bacon": 0.96,
+    "Others (Varieties)": 1.18
   },
   "Application / Use Case": {
-    "Organ Preservation": 0.92,
-    "Viability Assessment": 1.15,
-    "Physiologic Transport": 1.05,
-    "Reconditioning Marginal Organs": 1.18,
-    "Others (Research Use / Protocol development)": 1.10
+    "Cooking & Culinary": 0.94,
+    "Food Processing & Ingredients": 1.12,
+    "Topical & Skincare Applications": 1.08,
+    "Pharmaceuticals & Nutraceuticals": 1.15,
+    "Others (Industrial, Animal Feed, etc.)": 1.06
   },
   "By End User": {
-    "Hospitals & Clinics": 0.98,
-    "Specialty Clinic/Centers": 1.10,
-    "Transplant Centers": 1.08,
-    "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": 1.05
+    "Cosmetics & Personal Care": 1.10,
+    "Food & Beverages": 1.02,
+    "Pharmaceuticals": 1.14,
+    "Others (Nutraceuticals, etc.)": 1.04
+  },
+  "By Packaging": {
+    "Bottles": 1.0,
+    "Pouches": 1.08,
+    "Tins": 0.98,
+    "Others (Jars, etc.)": 1.05
+  },
+  "By Distribution Channel": {
+    "B2B": 1.04,
+    "Supermarkets or Hypermarkets": 0.98,
+    "Convenience Stores": 1.02,
+    "Others (Specialty Stores, etc.)": 1.10,
+    "E commerce Platforms": 1.18,
+    "Company Owned Websites": 1.12
   }
 };
 
@@ -200,4 +233,4 @@ console.log('Generated value.json and volume.json successfully');
 console.log('Value geographies:', Object.keys(valueData).length);
 console.log('Volume geographies:', Object.keys(volumeData).length);
 console.log('Segment types:', Object.keys(valueData['North America']));
-console.log('Sample - North America, By Type:', JSON.stringify(valueData['North America']['By Type'], null, 2));
+console.log('Sample - North America, By Product Type:', JSON.stringify(valueData['North America']['By Product Type'], null, 2));

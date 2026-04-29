@@ -1,28 +1,45 @@
 {
   "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
     },
     "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
+      "Hass": {},
+      "Fuerte": {},
+      "Pinkerton": {},
+      "Bacon": {},
+      "Others (Varieties)": {}
     },
     "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
+      "Cooking & Culinary": {},
+      "Food Processing & Ingredients": {},
+      "Pharmaceuticals & Nutraceuticals": {},
+      "Others (Industrial, Animal Feed, etc.)": {},
+      "Topical & Skincare Applications": {}
     },
     "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "Supermarkets or Hypermarkets": {},
+      "Convenience Stores": {},
+      "Others (Specialty Stores, etc.)": {},
+      "E commerce Platforms": {},
+      "Company Owned Websites": {}
     },
     "By Region": {
       "North America": {

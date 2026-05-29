@@ -665,10 +665,6 @@ async function processSegmentTypeAsync(
   // Also extract from valueData/volumeData if structure doesn't have segments
   const segmentItems: string[] = []
   const hierarchy: Record<string, string[]> = {}
-  const b2bHierarchy: Record<string, string[]> = {}
-  const b2cHierarchy: Record<string, string[]> = {}
-  const b2bItems: string[] = []
-  const b2cItems: string[] = []
   const records: DataRecord[] = []
   
   // Helper function to extract segments from a data source
@@ -879,30 +875,7 @@ async function processSegmentTypeAsync(
               }
             })
 
-            // Check for B2B/B2C
-            const level1 = segmentPath[0] || ''
-            if (level1 === 'B2B' || level1 === 'B2C') {
-              const segment = segmentPath[segmentPath.length - 1] || ''
-              if (segment && segment.trim() !== '') {
-                if (level1 === 'B2B') {
-                  const parentKey = segmentPath[1] || ''
-                  if (parentKey && !b2bHierarchy[parentKey]) {
-                    b2bHierarchy[parentKey] = []
-                  }
-                  if (!b2bItems.includes(segment)) {
-                    b2bItems.push(segment)
-                  }
-                } else {
-                  const parentKey = segmentPath[1] || ''
-                  if (parentKey && !b2cHierarchy[parentKey]) {
-                    b2cHierarchy[parentKey] = []
-                  }
-                  if (!b2cItems.includes(segment)) {
-                    b2cItems.push(segment)
-                  }
-                }
-              }
-            }
+            // B2B/B2C stay in the main hierarchy (no separate business-type tabs)
           })
         }
 
@@ -1188,10 +1161,6 @@ async function processSegmentTypeAsync(
       type: 'hierarchical',
       items: segmentItems,
       hierarchy,
-      b2b_hierarchy: Object.keys(b2bHierarchy).length > 0 ? b2bHierarchy : undefined,
-      b2c_hierarchy: Object.keys(b2cHierarchy).length > 0 ? b2cHierarchy : undefined,
-      b2b_items: b2bItems.length > 0 ? b2bItems : undefined,
-      b2c_items: b2cItems.length > 0 ? b2cItems : undefined,
     },
     records
   }
@@ -1266,54 +1235,87 @@ export async function processJsonDataAsync(
       throw new Error('No geographies found in any data source. Please check your JSON structure.')
     }
 
-    // Extract regions AND countries from "By Region" segment type as additional geographies
-    // This builds a full geography hierarchy: Global > Regions > Countries
+    // Build geography hierarchy: Global > Regions > Countries
+    const isMetaKey = (key: string) => /^\d{4}$/.test(key) || key === 'CAGR'
     const regionGeographies: string[] = []
     const regionToCountries: Record<string, string[]> = {}
     const allCountries: string[] = []
+
+    const addCountries = (region: string, countries: string[]) => {
+      if (countries.length === 0) return
+      regionToCountries[region] = countries
+      countries.forEach(country => {
+        if (!allCountries.includes(country)) {
+          allCountries.push(country)
+        }
+      })
+    }
+
+    // Regions from Global (or any top-level geo) "By Region" — keys are regions even if
+    // those names also exist as top-level geography keys in the JSON.
     for (const topGeo of geographies) {
-      const geoData = structureData[topGeo]
-      if (geoData && typeof geoData === 'object') {
-        // Look for "By Region" segment type
-        const byRegionData = geoData['By Region']
-        if (byRegionData && typeof byRegionData === 'object') {
-          // Extract region names (first level keys under "By Region")
-          const regions = Object.keys(byRegionData).filter(key => {
-            const value = byRegionData[key]
-            return value && typeof value === 'object' && !Array.isArray(value)
-          })
-          regions.forEach(region => {
-            if (!regionGeographies.includes(region) && !geographies.includes(region)) {
-              regionGeographies.push(region)
-            }
-            // Extract countries under each region (second level keys, excluding the region name itself)
-            const regionData = byRegionData[region]
-            if (regionData && typeof regionData === 'object') {
-              const countries = Object.keys(regionData).filter(key => {
-                return key !== region && typeof regionData[key] === 'object' && !Array.isArray(regionData[key])
-              })
-              if (countries.length > 0) {
-                regionToCountries[region] = countries
-                countries.forEach(country => {
-                  if (!allCountries.includes(country)) {
-                    allCountries.push(country)
-                  }
-                })
-              }
-            }
-          })
+      const byRegionData = structureData[topGeo]?.['By Region']
+      if (!byRegionData || typeof byRegionData !== 'object') continue
+
+      Object.keys(byRegionData).forEach(region => {
+        if (isMetaKey(region)) return
+        const value = byRegionData[region]
+        if (!value || typeof value !== 'object' || Array.isArray(value)) return
+        if (!regionGeographies.includes(region)) {
+          regionGeographies.push(region)
+        }
+        // Nested countries under By Region when present (e.g. North America > U.S.)
+        const nestedCountries = Object.keys(value).filter(
+          key =>
+            !isMetaKey(key) &&
+            key !== region &&
+            typeof value[key] === 'object' &&
+            !Array.isArray(value[key])
+        )
+        if (nestedCountries.length > 0) {
+          addCountries(region, nestedCountries)
+        }
+      })
+    }
+
+    // Countries from each region's "By Country" (avocado dataset uses this layout)
+    for (const region of regionGeographies) {
+      const byCountryData = structureData[region]?.['By Country']
+      if (!byCountryData || typeof byCountryData !== 'object') continue
+      const countries = Object.keys(byCountryData).filter(
+        key =>
+          !isMetaKey(key) &&
+          typeof byCountryData[key] === 'object' &&
+          !Array.isArray(byCountryData[key])
+      )
+      if (countries.length > 0) {
+        addCountries(region, countries)
+      }
+    }
+
+    // Fallback: top-level geographies with "By Country" but no Global By Region list
+    if (regionGeographies.length === 0) {
+      for (const topGeo of geographies) {
+        const byCountryData = structureData[topGeo]?.['By Country']
+        if (!byCountryData || typeof byCountryData !== 'object') continue
+        const countries = Object.keys(byCountryData).filter(
+          key =>
+            !isMetaKey(key) &&
+            typeof byCountryData[key] === 'object' &&
+            !Array.isArray(byCountryData[key])
+        )
+        if (countries.length > 0 && !regionGeographies.includes(topGeo)) {
+          regionGeographies.push(topGeo)
+          addCountries(topGeo, countries)
         }
       }
     }
 
-    // Add regions and countries to geographies list
     if (regionGeographies.length > 0) {
-      console.log(`Found ${regionGeographies.length} regions from "By Region":`, regionGeographies)
-      geographies = [...geographies, ...regionGeographies]
+      console.log(`Found ${regionGeographies.length} regions:`, regionGeographies)
     }
     if (allCountries.length > 0) {
-      console.log(`Found ${allCountries.length} countries from "By Region":`, allCountries)
-      geographies = [...geographies, ...allCountries]
+      console.log(`Found ${allCountries.length} countries across regions`)
     }
 
     console.log(`Found ${geographies.length} total geographies:`, geographies)
@@ -1359,9 +1361,12 @@ export async function processJsonDataAsync(
       return geographiesWithData.has(g)
     })
 
-    // Build geography dimension with full hierarchy
+    // Build geography dimension with full hierarchy (Global at top, regions, then countries)
+    const globalOnly = filteredGeographies.filter(
+      g => !regionGeographies.includes(g) && !allCountries.includes(g)
+    )
     const geographyDimension: GeographyDimension = {
-      global: filteredGeographies.filter(g => !regionGeographies.includes(g) && !allCountries.includes(g)),
+      global: globalOnly.length > 0 ? globalOnly : ['Global'],
       regions: regionGeographies,
       countries: regionToCountries,
       all_geographies: filteredGeographies

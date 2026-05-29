@@ -369,12 +369,30 @@ export function EnhancedFilterPanel() {
             onChange={(e) => {
               const newSegmentType = e.target.value
               setSelectedSegmentType(newSegmentType)
-              setCurrentSegmentSelection('') // Clear selection when type changes
-              setCascadePath([]) // Clear cascade path when type changes
-              // Update store - this will trigger save/restore of geography filters
-              updateFilters({ 
+              setCurrentSegmentSelection('')
+              setCascadePath([])
+
+              // By Distribution Channel: default to top-level B2B + B2C for comparison
+              const defaultSegments =
+                newSegmentType === 'By Distribution Channel' ? ['B2B', 'B2C'] : []
+              const defaultAdvanced =
+                defaultSegments.map((segment) => ({
+                  type: newSegmentType,
+                  segment,
+                  id: `${newSegmentType}::${segment}`,
+                }))
+
+              if (defaultSegments.length > 0) {
+                setSelectedSegments(defaultAdvanced)
+              } else {
+                setSelectedSegments([])
+              }
+
+              updateFilters({
                 segmentType: newSegmentType,
-                segments: [] // Clear segments when type changes
+                segments: defaultSegments,
+                advancedSegments: defaultAdvanced,
+                businessType: undefined,
               })
             }}
             className="w-full px-3 py-2 border border-gray-300 rounded-md text-black"

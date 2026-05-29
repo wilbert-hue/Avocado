@@ -7,19 +7,11 @@
       "Blends": {},
       "Others (Oil Spray, etc.)": {}
     },
-    "By Organ Type": {
-      "Hass": {},
-      "Fuerte": {},
-      "Pinkerton": {},
-      "Bacon": {},
-      "Others (Varieties)": {}
-    },
-    "Application / Use Case": {
-      "Cooking & Culinary": {},
-      "Food Processing & Ingredients": {},
-      "Pharmaceuticals & Nutraceuticals": {},
-      "Others (Industrial, Animal Feed, etc.)": {},
-      "Topical & Skincare Applications": {}
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
     },
     "By End User": {
       "Cosmetics & Personal Care": {},
@@ -27,53 +19,1328 @@
       "Pharmaceuticals": {},
       "Others (Nutraceuticals, etc.)": {}
     },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    },
+    "By Region": {
+      "North America": {},
+      "Europe": {},
+      "Asia Pacific": {},
+      "Latin America": {},
+      "Middle East": {},
+      "Africa": {}
+    }
+  },
+  "North America": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
     "By Packaging": {
       "Bottles": {},
       "Pouches": {},
       "Tins": {},
       "Others (Jars, etc.)": {}
     },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
     "By Distribution Channel": {
       "B2B": {},
-      "Supermarkets or Hypermarkets": {},
-      "Convenience Stores": {},
-      "Others (Specialty Stores, etc.)": {},
-      "E commerce Platforms": {},
-      "Company Owned Websites": {}
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
     },
-    "By Region": {
-      "North America": {
-        "U.S.": {},
-        "Canada": {}
-      },
-      "Europe": {
-        "U.K.": {},
-        "Germany": {},
-        "Italy": {},
-        "France": {},
-        "Spain": {},
-        "Russia": {},
-        "Rest of Europe": {}
-      },
-      "Asia Pacific": {
-        "China": {},
-        "India": {},
-        "Japan": {},
-        "South Korea": {},
-        "ASEAN": {},
-        "Australia": {},
-        "Rest of Asia Pacific": {}
-      },
-      "Latin America": {
-        "Brazil": {},
-        "Argentina": {},
-        "Mexico": {},
-        "Rest of Latin America": {}
-      },
-      "Middle East & Africa": {
-        "GCC": {},
-        "South Africa": {},
-        "Rest of Middle East & Africa": {}
+    "By Country": {
+      "U.S.": {},
+      "Canada": {}
+    }
+  },
+  "Europe": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    },
+    "By Country": {
+      "U.K.": {},
+      "Germany": {},
+      "Italy": {},
+      "France": {},
+      "Spain": {},
+      "Russia": {},
+      "Romania": {},
+      "Poland": {},
+      "Finland": {},
+      "Belgium": {},
+      "Rest of Europe": {}
+    }
+  },
+  "Asia Pacific": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    },
+    "By Country": {
+      "India": {},
+      "China": {},
+      "Japan": {},
+      "Australia": {},
+      "ASEAN": {},
+      "South Korea": {},
+      "Philippines": {},
+      "Rest of Asia Pacific": {}
+    }
+  },
+  "Latin America": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    },
+    "By Country": {
+      "Brazil": {},
+      "Argentina": {},
+      "Mexico": {},
+      "Rest of Latin America": {}
+    }
+  },
+  "Middle East": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    },
+    "By Country": {
+      "GCC Countries": {},
+      "Rest of Middle East": {}
+    }
+  },
+  "Africa": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    },
+    "By Country": {
+      "North Africa": {},
+      "Central Africa": {},
+      "South Africa": {}
+    }
+  },
+  "U.S.": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Canada": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "U.K.": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Germany": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "France": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Italy": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Spain": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Russia": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Romania": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Poland": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Finland": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Belgium": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Rest of Europe": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "China": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "India": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Japan": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "South Korea": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "ASEAN": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Australia": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Philippines": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Rest of Asia Pacific": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Brazil": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Mexico": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Argentina": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Rest of Latin America": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "GCC Countries": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Rest of Middle East": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "North Africa": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "South Africa": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
+      }
+    }
+  },
+  "Central Africa": {
+    "By Product Type": {
+      "Extra virgin Oil": {},
+      "Virgin Oil": {},
+      "Pure or Refined Oil": {},
+      "Blends": {},
+      "Others (Oil Spray, etc.)": {}
+    },
+    "By Packaging": {
+      "Bottles": {},
+      "Pouches": {},
+      "Tins": {},
+      "Others (Jars, etc.)": {}
+    },
+    "By End User": {
+      "Cosmetics & Personal Care": {},
+      "Food & Beverages": {},
+      "Pharmaceuticals": {},
+      "Others (Nutraceuticals, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "B2B": {},
+      "B2C": {
+        "Offline": {
+          "Convenience Stores": {},
+          "Others (Specialty Stores, etc.)": {},
+          "Supermarkets or Hypermarkets": {}
+        },
+        "Online": {
+          "Company Owned Websites": {},
+          "E commerce Platforms": {}
+        }
       }
     }
   }

@@ -44,6 +44,13 @@ export function GeographyMultiSelect() {
     return { globalItems, regions, countries, hasHierarchy, flatOptions }
   }, [data])
 
+  // Expand all regions when opening hierarchical dropdown
+  useEffect(() => {
+    if (isOpen && hasHierarchy && regions.length > 0) {
+      setExpandedRegions(new Set(regions))
+    }
+  }, [isOpen, hasHierarchy, regions])
+
   // Filter items based on search
   const searchResults = useMemo(() => {
     if (!searchTerm) return null

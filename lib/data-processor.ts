@@ -432,10 +432,13 @@ export function filterData(
       return false
     }
     
-    // 4. Business type filter - only apply if the record actually has B2B/B2C in its hierarchy
+    // 4. Business type filter - only when user explicitly selected B2B or B2C
     let businessTypeMatch = true
     const recordBusinessType = record.segment_hierarchy?.level_1
-    if (recordBusinessType === 'B2B' || recordBusinessType === 'B2C') {
+    if (
+      filters.businessType &&
+      (recordBusinessType === 'B2B' || recordBusinessType === 'B2C')
+    ) {
       businessTypeMatch = recordBusinessType === filters.businessType
     }
     
